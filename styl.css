@@ -1,0 +1,42 @@
+.boite{
+    width: 400px;
+    height: 250px;
+    text-align: center;
+background-color: beige;
+padding: 10px;
+background-clip: content-box;
+border: 5px solid red;
+}
+h1{
+  color: blueviolet;
+  text-align: center;
+  text-decoration: underline;
+  text-align: center;
+}
+h2{
+  color: chocolate;
+  text-align: left;
+}
+h3{
+  color: darkred;
+}
+.cat{
+  width: 150px;
+    height: 600px;
+    text-align: start;
+background-color: beige;
+padding: 300px;
+background-clip: content-box;
+margin: 20px; 
+  border: 100px solid gray;  
+
+}
+.horse{
+  width: 400px;
+    height: 250px;
+    text-align: center;
+background-color: beige;
+padding: 50px;
+background-clip: content-box;
+border: 5px solid gold;
+}
