@@ -21,22 +21,22 @@ h3{
   color: darkred;
 }
 .cat{
-  width: 150px;
-    height: 600px;
+  width: 400px;
+    height: 100px;
     text-align: start;
 background-color: beige;
-padding: 300px;
+padding: 200px;
 background-clip: content-box;
 margin: 20px; 
-  border: 100px solid gray;  
+  border: 80px solid gray;  
 
 }
 .horse{
   width: 400px;
-    height: 250px;
+    height: 300px;
     text-align: center;
 background-color: beige;
 padding: 50px;
 background-clip: content-box;
-border: 5px solid gold;
+border: 10px solid gold;
 }
